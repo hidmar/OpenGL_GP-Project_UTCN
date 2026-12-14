@@ -1,0 +1,25 @@
+# macOS / OS
+.DS_Store
+._*
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+tempCodeRunnerFile.*
+
+# Build outputs
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+compile_commands.json
+AlpineVillage3D
+*.o
+*.dSYM/
+
+# Local draft / assignment requirement files (keep GP_project_Documentation.pdf)
+*.docx
+*.rtf
